@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<VBox alignment="CENTER" spacing="20.0" 
+      xmlns="http://javafx.com/javafx/8" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="com.mycompany.javafxapplication1.AdminController"
+      style="-fx-background-color: #f4f4f4; -fx-padding: 40px; -fx-border-radius: 10px; -fx-background-radius: 10px;"
+      stylesheets="@primary.css">
+    
+    <!-- Header -->
+    <Label text="Admin Dashboard" 
+           style="-fx-text-fill: #333333; -fx-font-size: 28px; -fx-font-weight: bold; -fx-padding: 10px;" />
+
+    <!-- Welcome Message -->
+    <Label fx:id="adminWelcomeLabel" text="Welcome, Admin!" 
+           style="-fx-text-fill: #444; -fx-font-size: 16px;"/>
+
+    <!-- Functionality Buttons -->
+    <Button text="Manage Users" onAction="#handleManageUsers" 
+            style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10px 20px; -fx-background-radius: 5px;"/>
+    
+    <Button text="Logout" onAction="#handleLogout" 
+            style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10px 20px; -fx-background-radius: 5px;"/>
+    
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+</VBox>
